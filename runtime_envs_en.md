@@ -1,0 +1,27 @@
+简体中文 | [English](./runtime_envs.md)
+
+# runtime_envs — Measured environments
+
+## On-board runtime
+
+```
+libbsnnrt: v1.5.7 (2026-12-1)   — BSNN runtime 0.13 API
+chip: BST NX-7100-D032-L EVB S 32G, aarch64
+OS:   Ubuntu 24.04.5 LTS
+compiler: g++ 13.3.0, cmake 3.28.3
+OpenCV: 4.6.0
+benchmark tool: /userdata/bsnn/app/bsnn-sampbench
+```
+
+## Host compile toolchain
+
+```
+docker image: bst_ai_tools:2.2.0-a2000l   (bst_run, compile-only -sr -ss)
+precision:    f16
+```
+
+## Export environment
+
+```
+ultralytics 8.4.244, onnx, onnxsim (x86 host)
+```

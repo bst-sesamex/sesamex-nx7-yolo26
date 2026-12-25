@@ -1,0 +1,692 @@
+schema: 1
+name: sesamex-nx7-yolo26
+chip: NX-7100-D032-L
+bstnnx: bst_ai_tools 2.2.0-a2000l (BSTNNX FP16)
+bsnnrt: 0.13 (board libbsnnrt v1.5.7)
+precision: f16
+input:
+  size:
+  - 640
+  - 640
+  format: RGB
+  mean: 0
+  scale: 0.00390625
+task:
+  description: object detection / instance segmentation / pose estimation / oriented object detection / image classification
+  chips:
+    a2000l:
+    - variant: yolo26n
+      task: det
+      fps_sampbench: 1089.69
+      files:
+        metadata.bin:
+          size: 226
+          sha256: e15ec5edc8f64472c18916ea97152ab896e5e61fffc42179ad0ab1b32cc2d82e
+        weight_0.bin:
+          size: 5906336
+          sha256: 596fc1950617a944170c910b327f5e19b8dd95748d88f2bd16a7a24864ab7971
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 194448
+          sha256: 672c2fc5a259670a07bc6fa5b0597bdd7ad6c82a91fae278dc59eef3d6c962b5
+        rvv_lib.bin:
+          size: 163840
+          sha256: 2812bc1643442aab55f7572b44467a748e9bbd124c199327deb5bf42dda7ffe1
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999997353'
+        max_mae: '0.01171236'
+        max_abs_error: '72.5406799'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26s
+      task: det
+      fps_sampbench: 655.11
+      files:
+        metadata.bin:
+          size: 225
+          sha256: ed9f8759dd70c526eb955679d99fb3c11e23883d49b72586d2e214547cf0ced1
+        weight_0.bin:
+          size: 19539744
+          sha256: 7ce3a5fb1348bec191886630c04434b3b3502f25a3bd7a33ef950e3e21b9e332
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 226436
+          sha256: 6c311d6028ba194cd93d40b281bc25d53026eb30125d5582722a77682707ac1b
+        rvv_lib.bin:
+          size: 163840
+          sha256: 2812bc1643442aab55f7572b44467a748e9bbd124c199327deb5bf42dda7ffe1
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999990018'
+        max_mae: '0.01161247'
+        max_abs_error: '117.9663086'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26m
+      task: det
+      fps_sampbench: 356.97
+      files:
+        metadata.bin:
+          size: 226
+          sha256: a3cc5a51da7a05ddd491b6001dc5d12cbfed1b55b23b156a3aac4c86484a52e6
+        weight_0.bin:
+          size: 40306656
+          sha256: a55ede83a1798f4b3fa21aec93822699f72c5b270a03345fecada007ffc9ff17
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 265628
+          sha256: a760958a61ba9a7152b47cc8c01d8e450e47f7210a126555ae189a108c95ccb8
+        rvv_lib.bin:
+          size: 163840
+          sha256: 2812bc1643442aab55f7572b44467a748e9bbd124c199327deb5bf42dda7ffe1
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999984510'
+        max_mae: '0.01911410'
+        max_abs_error: '138.8947144'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26l
+      task: det
+      fps_sampbench: 281.31
+      files:
+        metadata.bin:
+          size: 226
+          sha256: d24d16d99b1376cec0563f01c9fd7ee959ca8b0fae763b031361441ff513aef7
+        weight_0.bin:
+          size: 48826528
+          sha256: aa730a48dbe43d44562cbdf811bccce49666daaff22c6b91d18339938f9b3dac
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 375676
+          sha256: 642033c9b4284481c37e6b833edfb349764874b54fa31d5a504d0b84b0be195e
+        rvv_lib.bin:
+          size: 163840
+          sha256: 2812bc1643442aab55f7572b44467a748e9bbd124c199327deb5bf42dda7ffe1
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999959937'
+        max_mae: '0.03125977'
+        max_abs_error: '216.2967834'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26x
+      task: det
+      fps_sampbench: 132.26
+      files:
+        metadata.bin:
+          size: 231
+          sha256: af3386c3fa35ce8c1c24ee03f9d089a5d502ca598f1b4b6c54c76b9ebcf50533
+        weight_0.bin:
+          size: 109042336
+          sha256: dc519718a1900380d56ff5e25f9ae6942f66eba04f8b1d494b1e00b939420edf
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 392036
+          sha256: 8dead7d86420cd72dafd6d29f01db193bee0d97736cbc4cee4c6e2690bbeaef7
+        rvv_lib.bin:
+          size: 163840
+          sha256: 2812bc1643442aab55f7572b44467a748e9bbd124c199327deb5bf42dda7ffe1
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999944498'
+        max_mae: '0.04037480'
+        max_abs_error: '269.6285553'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26n-seg
+      task: seg
+      fps_sampbench: 867.39
+      files:
+        metadata.bin:
+          size: 302
+          sha256: 0a278e2b4e79303a9f348ae5d6bbe1a370b3c98b8ce526310101efc65a715d91
+        weight_0.bin:
+          size: 6547776
+          sha256: 4a27ad423fde209aff8c2b380d1efbcab462e9738855d1ae8bb38739344c7ab2
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 220216
+          sha256: 5d8d6a35895c78903359882eb8f698db70a260f62d732f6fde78fe405c9cf282
+        rvv_lib.bin:
+          size: 163840
+          sha256: 2812bc1643442aab55f7572b44467a748e9bbd124c199327deb5bf42dda7ffe1
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999796663'
+        max_mae: '0.01626046'
+        max_abs_error: '57.7150269'
+        tensors_passed: 2/2
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26s-seg
+      task: seg
+      fps_sampbench: 490.15
+      files:
+        metadata.bin:
+          size: 302
+          sha256: 1d46cfcda8a340d20fba61e8931a1fb869248f52ed9cc9a0c22ca3dffacc58a1
+        weight_0.bin:
+          size: 21294976
+          sha256: 0b448804924d3fd7f23b669bb77b95033652a1b7026b78a65af47bd9bd9bf77a
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 254688
+          sha256: dcd2f39849bdb55b1b7440bc2b0e90a95caaaa9bd19ef44e2fea36a36a0c82f6
+        rvv_lib.bin:
+          size: 163840
+          sha256: 2812bc1643442aab55f7572b44467a748e9bbd124c199327deb5bf42dda7ffe1
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999644424'
+        max_mae: '0.01006317'
+        max_abs_error: '84.8917236'
+        tensors_passed: 2/2
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26m-seg
+      task: seg
+      fps_sampbench: 218.50
+      files:
+        metadata.bin:
+          size: 307
+          sha256: 82b4af731431dcc132befd851361027d0e587677694fe0330c66dbfe6c977b42
+        weight_0.bin:
+          size: 46384352
+          sha256: 3fdc80eb43febc0a86325553c9550efa687f63697dc2fee91f541f92a055b7e3
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 303192
+          sha256: 14720bf6540e3b91d1b3f7af52c818fb3e5919d3640e879b3001e489d2fa7c67
+        rvv_lib.bin:
+          size: 163840
+          sha256: 2812bc1643442aab55f7572b44467a748e9bbd124c199327deb5bf42dda7ffe1
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.998421532'
+        max_mae: '0.03093129'
+        max_abs_error: '253.1452637'
+        tensors_passed: 2/2
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26l-seg
+      task: seg
+      fps_sampbench: 187.23
+      files:
+        metadata.bin:
+          size: 307
+          sha256: d7de14a29de2a71c7b7a92dd4d98dc8e30ab5ce4fa83218377c3797a91164c7d
+        weight_0.bin:
+          size: 54912800
+          sha256: 6b1b99ed8e66525e438ec345c59fd5ffe32657ae26d14d1d968ca1595dc088b8
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 411896
+          sha256: 72caf802a4752ee440ba512726d620d441430772b756c3bf4909398daea5b36e
+        rvv_lib.bin:
+          size: 163840
+          sha256: 2812bc1643442aab55f7572b44467a748e9bbd124c199327deb5bf42dda7ffe1
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.998725559'
+        max_mae: '0.04205526'
+        max_abs_error: '172.9689026'
+        tensors_passed: 2/2
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26x-seg
+      task: seg
+      fps_sampbench: 74.40
+      files:
+        metadata.bin:
+          size: 307
+          sha256: 0033feb4386a2501cae9ec7eec198c6d9aee2370f21450d85a19a0436aa47a33
+        weight_0.bin:
+          size: 123135968
+          sha256: ec76d42efa39507af71cfec8e526fc8bcebc81ccddb86371b52d17361dd26a06
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 456324
+          sha256: a6d0bfc7231997608d174124276013c26b2872c3de7064da9ec54d457af9333f
+        rvv_lib.bin:
+          size: 163840
+          sha256: 2812bc1643442aab55f7572b44467a748e9bbd124c199327deb5bf42dda7ffe1
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.998575306'
+        max_mae: '0.05029031'
+        max_abs_error: '103.0090790'
+        tensors_passed: 2/2
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26n-pose
+      task: pose
+      fps_sampbench: 596.56
+      files:
+        metadata.bin:
+          size: 228
+          sha256: 3b420154b887e57e3b4bba53a85eb644d4c2afddebdd25afc09d58aa0c757e32
+        weight_0.bin:
+          size: 12276480
+          sha256: c61551afba2a1c1987ce49f6ccbf73d6caefdd53bfcd5af86b6f4a597265946d
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 220164
+          sha256: 69a1292ce72e81e80bab2070488e71fccb1300c08bc873f6060f8e0bb36e0ffc
+        rvv_lib.bin:
+          size: 163840
+          sha256: d31267d35e0e91ff6e0d9f76b1dc696dcf5280887a3d399ccb1144c64a08a607
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999998817'
+        max_mae: '0.17451989'
+        max_abs_error: '32.8664551'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26s-pose
+      task: pose
+      fps_sampbench: 432.08
+      files:
+        metadata.bin:
+          size: 228
+          sha256: 6929b99130a7b99fdd3832fc081b5d39f379870e98b6847e2d73885d29491973
+        weight_0.bin:
+          size: 26651488
+          sha256: bd65c7b3d0809093f5c792b6911f0a3495059108238fc47fd23a79b17de06688
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 252932
+          sha256: c21052c8c497eb353a6c1bfea30f31fb43606e2879421fa3e0536ea834032701
+        rvv_lib.bin:
+          size: 163840
+          sha256: d31267d35e0e91ff6e0d9f76b1dc696dcf5280887a3d399ccb1144c64a08a607
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999999699'
+        max_mae: '0.10496208'
+        max_abs_error: '13.1538086'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26m-pose
+      task: pose
+      fps_sampbench: 275.55
+      files:
+        metadata.bin:
+          size: 228
+          sha256: 3b0611bf35900cba02486edcb5ecbd2ee28a0adfcf22fbc9b56d153c0b90d7b6
+        weight_0.bin:
+          size: 47959552
+          sha256: 8fc202f8dd0cbef4a4b70a88138e44e2f52e4f667c5a88da9664c31c72774a03
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 291496
+          sha256: f6842436b3bddcd87855930190da5099428b0ef91dd74ec9ff5f864be69fb7e4
+        rvv_lib.bin:
+          size: 163840
+          sha256: d31267d35e0e91ff6e0d9f76b1dc696dcf5280887a3d399ccb1144c64a08a607
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999999444'
+        max_mae: '0.11483178'
+        max_abs_error: '29.9175262'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26l-pose
+      task: pose
+      fps_sampbench: 229.50
+      files:
+        metadata.bin:
+          size: 227
+          sha256: b69a1b7aae2b9f1eb5c379dc41cd26718763d4bb091ca5a9f50f510ca23dccd2
+        weight_0.bin:
+          size: 56445472
+          sha256: 1a988c93904a614f0d8d289989f18158ae8faedc4b0cd3382cc56974811327da
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 402344
+          sha256: 8d5a3ff9546264d17a8a8230e56341060e8c383781b8de9a6ce05219f5cad072
+        rvv_lib.bin:
+          size: 163840
+          sha256: d31267d35e0e91ff6e0d9f76b1dc696dcf5280887a3d399ccb1144c64a08a607
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999998882'
+        max_mae: '0.16425957'
+        max_abs_error: '32.4856567'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26x-pose
+      task: pose
+      fps_sampbench: 118.03
+      files:
+        metadata.bin:
+          size: 234
+          sha256: 69d66933d0436ca0c4a81eb8d7fbe814e17fb614f884b8850e26d4298d612590
+        weight_0.bin:
+          size: 117947936
+          sha256: c68d88bdb64596bdd5f585fc69e926c7c3a6cffae73bc76adb4bc74d2a25d029
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 419580
+          sha256: d14a3bcffc9dcbb642c0091556f2c7ec8be30494ecf07e22ae68f1d1270fce14
+        rvv_lib.bin:
+          size: 163840
+          sha256: d31267d35e0e91ff6e0d9f76b1dc696dcf5280887a3d399ccb1144c64a08a607
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999998805'
+        max_mae: '0.15936720'
+        max_abs_error: '38.4229889'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26n-obb
+      task: obb
+      fps_sampbench: 746.66
+      files:
+        metadata.bin:
+          size: 227
+          sha256: 8b89a08c9bafacfb18d5072f7fd00c2ae0060cd74e2cd86057db8e07214f4c15
+        weight_0.bin:
+          size: 7270752
+          sha256: a79694666a01adb36ab5f6137af32659c967bd1843cf5ecf66df9e3fb9f9be16
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 226924
+          sha256: efb083408b20c1185dca7216ff546efd1d5d05e10667c8e9d1eb41647e29ed0e
+        rvv_lib.bin:
+          size: 163840
+          sha256: e07b2ff4d1ebf0428d31ce33390325f1d6e260f47d9620896ac259430557d873
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999987637'
+        max_mae: '0.07990465'
+        max_abs_error: '66.6918030'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26s-obb
+      task: obb
+      fps_sampbench: 517.86
+      files:
+        metadata.bin:
+          size: 227
+          sha256: 63336439a61937c738108a9bf259864d4caa5a52fbdfc5d17649bb6cc60a6270
+        weight_0.bin:
+          size: 21261856
+          sha256: d751a540e15bfb9db2f0da338e5ebcdc38bd43917e6fe5e6cf461130d3364e9e
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 258736
+          sha256: 9f9ef8471c6b58310811b31a3a0a8dada1a4d4a68e9c53081b8dbf981e3d277f
+        rvv_lib.bin:
+          size: 163840
+          sha256: e07b2ff4d1ebf0428d31ce33390325f1d6e260f47d9620896ac259430557d873
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999960460'
+        max_mae: '0.08550701'
+        max_abs_error: '164.1595154'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26m-obb
+      task: obb
+      fps_sampbench: 305.30
+      files:
+        metadata.bin:
+          size: 227
+          sha256: fcc1f939f981efca784208c354d94687eea69597ad2cd5898d483e80162d294e
+        weight_0.bin:
+          size: 42994528
+          sha256: cc15cf41318413a5f7864bbd80d4c8aa45f568d30f969f240ba13d1f50354f66
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 297864
+          sha256: 2c9db14aafc5eb2fbe98d9ff48f73113f9c48a9f42e269f7307b5aea6fdd15b3
+        rvv_lib.bin:
+          size: 163840
+          sha256: abdef6d05ef22c670134b94782f50040ea70e649e69eab2da4d528a9999ba951
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999987713'
+        max_mae: '0.06448142'
+        max_abs_error: '179.4290771'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26l-obb
+      task: obb
+      fps_sampbench: 248.40
+      files:
+        metadata.bin:
+          size: 227
+          sha256: 557fcb257b1a6edeb04bc35d14348f35fcc5c72411c20e305445f7c5ab31576a
+        weight_0.bin:
+          size: 51496032
+          sha256: 403187ac0b00089f495ad8cd45973ba9a3e01e4656fcb7df59b67330b44c4e8b
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 408808
+          sha256: 4b52b5d5c88a89e4684d3c454f57fb7ff9637d26e67dd98b1257eead173b4944
+        rvv_lib.bin:
+          size: 163840
+          sha256: abdef6d05ef22c670134b94782f50040ea70e649e69eab2da4d528a9999ba951
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999958387'
+        max_mae: '0.11919866'
+        max_abs_error: '272.6983948'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26x-obb
+      task: obb
+      fps_sampbench: 122.40
+      files:
+        metadata.bin:
+          size: 232
+          sha256: b4ccac06a8e956c86dd2a770b0b9ffe8a7824cc627e04b4b03fde89d400a48cd
+        weight_0.bin:
+          size: 113994144
+          sha256: 1587e2a260d01b6a0ab1df7902acc8a42a9cdaa3ea7216cec6ca68c484b6fac3
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 425492
+          sha256: 46c805d9e98a431d8ecb5b012eb266b957e47e4a48bd52088557db7c4096ef07
+        rvv_lib.bin:
+          size: 163840
+          sha256: abdef6d05ef22c670134b94782f50040ea70e649e69eab2da4d528a9999ba951
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999971101'
+        max_mae: '0.09675845'
+        max_abs_error: '216.8159332'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26n-cls
+      task: cls
+      fps_sampbench: 2117.30
+      files:
+        metadata.bin:
+          size: 224
+          sha256: 2f8f2225fdafb88cc7011461e094b978f78f04bbb0896b3d6fabb27f4b895bd7
+        weight_0.bin:
+          size: 5867456
+          sha256: ba6d7717bbc06a36813212b18e5020e9dc494357d1242f18b74315fd27d725f9
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 73884
+          sha256: 1db59ee5034fb0c979fb030308203aaf4f59aea01ac4d3bf15096671711d3929
+        rvv_lib.bin:
+          size: 163840
+          sha256: 5a0ed4965fee79ae398f3411cf3ec794a285ac93de1682a5c7c9a59b1e544fed
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999602324'
+        max_mae: '0.00002456'
+        max_abs_error: '0.0097555'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26s-cls
+      task: cls
+      fps_sampbench: 1251.85
+      files:
+        metadata.bin:
+          size: 224
+          sha256: f3384558dc8ec9ce8bef2f6f41e0aaf20cecf3a181d7b3faa26d32e47675834e
+        weight_0.bin:
+          size: 13431616
+          sha256: 463af85135dd1de45892d7887227354d449cdaa7c1565fd65da5bdc6b94cd61a
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 90344
+          sha256: 21cc76994cd2f5ede561194e5987a122438722925a142f908ce3635d7af600b8
+        rvv_lib.bin:
+          size: 163840
+          sha256: 5a0ed4965fee79ae398f3411cf3ec794a285ac93de1682a5c7c9a59b1e544fed
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999850618'
+        max_mae: '0.00001573'
+        max_abs_error: '0.0070003'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26m-cls
+      task: cls
+      fps_sampbench: 654.87
+      files:
+        metadata.bin:
+          size: 224
+          sha256: 1dcbac08084d8597ed7e37473222602791399f91cb885b8cd4b40ced80d2822a
+        weight_0.bin:
+          size: 22708704
+          sha256: bc1e8a64801507c380e5a85002cd22d3c36fcbd9855942f1d81207d849356ffc
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 109520
+          sha256: 39f6adfa401a18365b40149b00ab6126b3b9ad06f5afba779e1f3d67101357c6
+        rvv_lib.bin:
+          size: 163840
+          sha256: 5a0ed4965fee79ae398f3411cf3ec794a285ac93de1682a5c7c9a59b1e544fed
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999873761'
+        max_mae: '0.00001372'
+        max_abs_error: '0.0057006'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26l-cls
+      task: cls
+      fps_sampbench: 499.13
+      files:
+        metadata.bin:
+          size: 224
+          sha256: bc7c97c1ff306f4223e792e9e9038f0f7d4858362f4c58d1e604520acc947ece
+        weight_0.bin:
+          size: 27496384
+          sha256: f4d9be524a5878c045abc0e59d2549b3bd125478ed40a7f27d236f53f4029273
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 178928
+          sha256: b0a25bdde24d7f08df84fe578b9e15c7408eb8c20916ceb2c0af2f01e6fdae16
+        rvv_lib.bin:
+          size: 163840
+          sha256: 5a0ed4965fee79ae398f3411cf3ec794a285ac93de1682a5c7c9a59b1e544fed
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999870992'
+        max_mae: '0.00001285'
+        max_abs_error: '0.0056047'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
+    - variant: yolo26x-cls
+      task: cls
+      fps_sampbench: 217.93
+      files:
+        metadata.bin:
+          size: 231
+          sha256: e7239a34a1f7f05fda5b2cf45cda5f004d7213acdcec20053bb9f5be4c799dd2
+        weight_0.bin:
+          size: 57322880
+          sha256: a8cfc362b5869875f30cd4e91b7432c946de92c516506ef301d169e5fc8352e4
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 190180
+          sha256: b577e623e7b87b9df6ed278ad0eea2b26a243673328c9e0f4ca1b9e32b110998
+        rvv_lib.bin:
+          size: 163840
+          sha256: 5a0ed4965fee79ae398f3411cf3ec794a285ac93de1682a5c7c9a59b1e544fed
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999907818'
+        max_mae: '0.00001071'
+        max_abs_error: '0.0046666'
+        tensors_passed: 1/1
+        result: PASS
+        source: YOLO26 A2000U/A2000L deployment test report (reviewed), sec 3.4
