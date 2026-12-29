@@ -5,7 +5,7 @@
 | item | value |
 |---|---|
 | task | image classification, `yolo26n-cls`, `yolo26s-cls`, `yolo26m-cls`, `yolo26l-cls`, `yolo26x-cls` |
-| chip | NX-7100-D032-L EVB S 32G |
+| chip | NX-7100-D032-M EVB S 32G |
 | precision | FP16 (BSTNNX `f16`) |
 | input | 640x640 RGB, batch 1 |
 | metric | FPS, pure inference incl. submit + wait, no pre/post-processing |

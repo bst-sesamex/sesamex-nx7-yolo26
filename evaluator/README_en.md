@@ -46,7 +46,7 @@ is compared tensor-by-tensor against the upstream ONNX FP32 reference.
 | `yolo26l-cls` | 1/1 | 0.999870992 | 0.00001285 | 0.0056047 | PASS |
 | `yolo26x-cls` | 1/1 | 0.999907818 | 0.00001071 | 0.0046666 | PASS |
 
-> Conditions: NX-7100-D032-L, 100 random images from each task's test split.
+> Conditions: NX-7100-D032-M, 100 random images from each task's test split.
 
 ## Usage
 

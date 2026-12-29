@@ -2,7 +2,7 @@
 
 # benchmarks — 板端 FPS 实测
 
-> YOLO26 在 NX-7100-D032-L 上的板端 FPS 实测。
+> YOLO26 在 NX-7100-D032-M 上的板端 FPS 实测。
 
 ## 实测 FPS
 

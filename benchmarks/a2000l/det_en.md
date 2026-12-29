@@ -5,7 +5,7 @@
 | item | value |
 |---|---|
 | task | object detection, `yolo26n`, `yolo26s`, `yolo26m`, `yolo26l`, `yolo26x` |
-| chip | NX-7100-D032-L EVB S 32G |
+| chip | NX-7100-D032-M EVB S 32G |
 | precision | FP16 (BSTNNX `f16`) |
 | input | 640x640 RGB, batch 1 |
 | metric | FPS, pure inference incl. submit + wait, no pre/post-processing |

@@ -2,7 +2,7 @@
 
 # conversion — Model compilation
 
-> Pipeline: export pt to ONNX, then compile to BSTNNX FP16 inside the docker toolchain, target chip **NX-7100-D032-L**.
+> Pipeline: export pt to ONNX, then compile to BSTNNX FP16 inside the docker toolchain, target chip **NX-7100-D032-M**.
 
 ```
 .pt --export_onnx_yolo.py--> .onnx --compile.sh (docker bst_run)--> model/a2000l/<variant>/

@@ -5,7 +5,7 @@
 | item | value |
 |---|---|
 | task | oriented bounding box detection, `yolo26n-obb`, `yolo26s-obb`, `yolo26m-obb`, `yolo26l-obb`, `yolo26x-obb` |
-| chip | NX-7100-D032-L EVB S 32G |
+| chip | NX-7100-D032-M EVB S 32G |
 | precision | FP16 (BSTNNX `f16`) |
 | input | 640x640 RGB, batch 1 |
 | metric | FPS, pure inference incl. submit + wait, no pre/post-processing |

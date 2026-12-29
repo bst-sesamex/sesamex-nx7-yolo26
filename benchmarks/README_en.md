@@ -2,7 +2,7 @@
 
 # benchmarks — On-board FPS results
 
-> On-board FPS of YOLO26 on NX-7100-D032-L.
+> On-board FPS of YOLO26 on NX-7100-D032-M.
 
 ## Results
 

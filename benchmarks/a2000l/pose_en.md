@@ -5,7 +5,7 @@
 | item | value |
 |---|---|
 | task | pose estimation, `yolo26n-pose`, `yolo26s-pose`, `yolo26m-pose`, `yolo26l-pose`, `yolo26x-pose` |
-| chip | NX-7100-D032-L EVB S 32G |
+| chip | NX-7100-D032-M EVB S 32G |
 | precision | FP16 (BSTNNX `f16`) |
 | input | 640x640 RGB, batch 1 |
 | metric | FPS, pure inference incl. submit + wait, no pre/post-processing |

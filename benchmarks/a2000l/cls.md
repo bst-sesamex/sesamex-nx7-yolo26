@@ -5,7 +5,7 @@
 | 项目 | 值 |
 |---|---|
 | 任务 | 图像分类，`yolo26n-cls`, `yolo26s-cls`, `yolo26m-cls`, `yolo26l-cls`, `yolo26x-cls` |
-| 芯片 | NX-7100-D032-L EVB S 32G |
+| 芯片 | NX-7100-D032-M EVB S 32G |
 | 精度 | FP16（BSTNNX `f16`） |
 | 输入 | 640x640 RGB，batch 1 |
 | 指标 | FPS，纯推理，含提交与等待，不含前后处理 |

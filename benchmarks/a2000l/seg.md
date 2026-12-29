@@ -5,7 +5,7 @@
 | 项目 | 值 |
 |---|---|
 | 任务 | 实例分割，`yolo26n-seg`, `yolo26s-seg`, `yolo26m-seg`, `yolo26l-seg`, `yolo26x-seg` |
-| 芯片 | NX-7100-D032-L EVB S 32G |
+| 芯片 | NX-7100-D032-M EVB S 32G |
 | 精度 | FP16（BSTNNX `f16`） |
 | 输入 | 640x640 RGB，batch 1 |
 | 指标 | FPS，纯推理，含提交与等待，不含前后处理 |

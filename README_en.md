@@ -2,7 +2,7 @@
 
 # sesamex-nx7-yolo26
 
-YOLO26 object detection, instance segmentation, pose estimation, oriented object detection, image classification on BST **NX-7100-D032-L**: 25 BSTNNX FP16 packages.
+YOLO26 object detection, instance segmentation, pose estimation, oriented object detection, image classification on BST **NX-7100-D032-M**: 25 BSTNNX FP16 packages.
 
 - **Tasks**: object detection (det), instance segmentation (seg), pose estimation (pose), oriented object detection (obb), image classification (cls)
 - **Upstream**: Ultralytics YOLO26 (AGPL-3.0)
@@ -23,7 +23,7 @@ All models take 640x640 RGB (letterbox) input, FP16, batch 1.
 
 ## 2. Supported models and board FPS
 
-`bsnn-sampbench` pure inference on the NX-7100-D032-L board, batch 1.
+`bsnn-sampbench` pure inference on the NX-7100-D032-M board, batch 1.
 
 | model | task | FPS |
 |---|---|---:|

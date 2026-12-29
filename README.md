@@ -2,7 +2,7 @@
 
 # sesamex-nx7-yolo26
 
-YOLO26 目标检测、实例分割、姿态估计、旋转框检测、图像分类在 BST **NX-7100-D032-L** 上的部署包，共 25 个 BSTNNX FP16 编译包。
+YOLO26 目标检测、实例分割、姿态估计、旋转框检测、图像分类在 BST **NX-7100-D032-M** 上的部署包，共 25 个 BSTNNX FP16 编译包。
 
 - **任务**：目标检测（det） / 实例分割（seg） / 姿态估计（pose） / 旋转框检测（obb） / 图像分类（cls）
 - **上游**：Ultralytics YOLO26（AGPL-3.0）
@@ -25,7 +25,7 @@ YOLO26 目标检测、实例分割、姿态估计、旋转框检测、图像分�
 
 ## 2. 支持的模型与板端 FPS
 
-NX-7100-D032-L 板端 `bsnn-sampbench` 纯推理，batch 1。
+NX-7100-D032-M 板端 `bsnn-sampbench` 纯推理，batch 1。
 
 | 模型 | 任务 | FPS |
 |---|---|---:|
